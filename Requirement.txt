@@ -1,0 +1,9 @@
+#install these dependecy
+
+torch
+torchvision
+numpy
+matplotlib
+seaborn
+scikit-learn
+flwr
